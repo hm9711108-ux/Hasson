@@ -172,7 +172,7 @@ html{scroll-padding-top:72px}
 .mt{flex:1}
 .bd{position:absolute;top:8px;inset-inline-start:8px;z-index:2;padding:3px 12px;background:var(--gd);color:#0a0907;font-size:12px}
 .pr{margin-top:4px;display:flex;gap:8px;align-items:baseline}.pr b{font-weight:500;color:var(--gd);font-size:15px}.pr s{color:var(--mu);font-size:13px}
-.adm{display:block;text-align:center;padding:14px;padding-bottom:calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--ln);color:var(--mu);font-size:14px}.adm:hover{color:var(--gd)}
+.adm{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 16px 0;min-height:48px;border:1px solid var(--gd);color:var(--gd);font-size:15px;transition:background .3s,color .3s}.adm:hover{background:var(--gd);color:#0a0907}
 .tt b{color:var(--tx);font-weight:500}
 @media(min-width:720px){
 .gr{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -184,6 +184,46 @@ html{scroll-padding-top:72px}
 @media(hover:hover){.qb{display:flex}.cd:hover .qb{opacity:1;transform:none}.cd:hover .im img{transform:scale(1.07)}}
 @media(max-width:767px){.dk{display:none!important}.bn{display:grid}body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}#ts{bottom:calc(74px + env(safe-area-inset-bottom))}.fl video{aspect-ratio:4/5}}
 @media(prefers-reduced-motion:reduce){*,::before{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+#ad{position:fixed;inset:0;z-index:150;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;background:var(--bg);color:var(--tx);font:400 16px/1.6 var(--fb)}
+#ad .tabs{gap:0}#ad .r video{width:56px;height:70px;object-fit:cover;flex:none;background:var(--bg2)}#ad #avp{font-size:14px;color:var(--mu);margin-top:8px;min-height:22px}
+#ad button,#ad input,#ad select{font:inherit;color:inherit}
+#ad a{color:var(--gd)}
+#ad h1,#ad h2,#ad h3{font-family:Amiri,serif;font-weight:700}
+#ad .box{max-width:400px;margin:0 auto;padding:18vh 20px 40px;display:flex;flex-direction:column;gap:12px;text-align:center}
+#ad .box h1{font-size:2.4rem;color:var(--gd)}
+#ad input,#ad select{width:100%;min-height:48px;padding:0 14px;background:var(--cd);border:1px solid var(--ln);border-radius:0}
+#ad input:focus,#ad select:focus{outline:2px solid var(--gd);outline-offset:1px}
+#ad .b{min-height:46px;padding:0 20px;border:1px solid var(--gd);background:none;color:var(--gd);cursor:pointer}
+#ad .b.p{background:var(--gd);color:#fff}
+#ad .b.d{border-color:#a33;color:#a33}
+#ad #aer{color:#a33;font-size:14px;min-height:22px}
+#ad header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 16px;border-bottom:1px solid var(--ln);background:var(--cd)}
+#ad header b{font:700 1.5rem Amiri,serif;color:var(--gd);flex:1}
+#ad header small{color:var(--mu);max-width:100%;overflow:hidden;text-overflow:ellipsis}
+#ad .tabs{display:flex;border-bottom:1px solid var(--ln)}
+#ad .tabs button{flex:1;min-height:50px;background:none;border:0;border-bottom:2px solid transparent;color:var(--mu);cursor:pointer}
+#ad .tabs .on{color:var(--tx);border-color:var(--gd)}
+#ad main{max-width:860px;margin:0 auto;padding:16px}
+#ad .bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+#ad .note{background:var(--bg2);padding:12px 14px;margin-bottom:16px;font-size:14px}
+#ad .r{display:flex;align-items:center;gap:12px;padding:12px;margin-bottom:8px;background:var(--cd);border:1px solid var(--ln)}
+#ad .r img{width:56px;height:70px;object-fit:cover;flex:none;background:var(--bg2)}
+#ad .r>div{flex:1;min-width:0}
+#ad .r h3{font-size:1.1rem;line-height:1.3}
+#ad .r small{color:var(--mu)}
+#ad .r .b{min-height:40px;padding:0 12px;font-size:14px}
+#ad .rb{display:flex;flex-direction:column;gap:6px}
+#ad .em{text-align:center;color:var(--mu);padding:40px 10px}
+#ad label{display:block;font-size:13px;color:var(--mu);margin:12px 0 4px}
+#ad .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#ad dialog{width:min(520px,calc(100% - 20px));max-height:92dvh;margin:auto;padding:20px;border:1px solid var(--gd);background:var(--bg);color:var(--tx);overflow-y:auto}
+#ad dialog::backdrop{background:rgba(0,0,0,.55)}
+#ad dialog h2{font-size:1.6rem}
+#ad #apv{width:100%;max-height:220px;object-fit:contain;margin-top:10px;background:var(--bg2)}
+#ad .fa{display:flex;gap:10px;margin-top:20px}
+#ad .fa .b{flex:1}
+#ad #tt{position:fixed;bottom:20px;inset-inline:0;display:flex;justify-content:center;pointer-events:none;z-index:99}
+#ad #tt span{background:var(--tx);color:var(--bg);padding:11px 22px;font-size:14px}
 </style>
 </head>
 <body>
@@ -201,6 +241,7 @@ html{scroll-padding-top:72px}
 <symbol id="i-ch" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
 <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9H4z"/></symbol>
 <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></symbol>
+<symbol id="i-set" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
 </defs></svg>
 
 <div id="ld"><svg class="i"><use href="#i-moon"/></svg><b data-t="h1">رمضان كريم</b></div>
@@ -266,8 +307,8 @@ html{scroll-padding-top:72px}
 <div class="bk" id="bk"></div>
 <aside class="dr" id="dr" role="dialog" aria-modal="true" aria-hidden="true">
 <div class="dh"><div class="tabs"><button class="tab" data-tab="c" data-t="order"></button><button class="tab" data-tab="f" data-t="favs"></button></div><button class="ib" id="dx" data-l="close"><svg class="i"><use href="#i-x"/></svg></button></div>
+<button class="adm" id="admb"><svg class="i"><use href="#i-set"/></svg><span data-t="adm"></span></button>
 <div id="db"></div><div id="df"></div>
-<a class="adm" href="admin.html" data-t="adm"></a>
 </aside>
 
 <div class="qv" id="qv" hidden role="dialog" aria-modal="true">
@@ -277,10 +318,56 @@ html{scroll-padding-top:72px}
 <figure><img id="qi" alt=""><figcaption><div><h3 id="qt"></h3><span id="qk"></span></div>
 <div class="qa"><button class="ib qf" id="qf" data-l="favs"><svg class="i"><use href="#i-heart"/></svg></button><button class="bt" id="qc"><svg class="i"><use href="#i-plus"/></svg><span data-t="add"></span></button><a class="bt p" id="qa" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg><span data-t="wa"></span></a></div></figcaption></figure>
 </div>
+<div id="ad" hidden>
+
+<div class="box" id="alg">
+<h1>لوحة المدير</h1>
+<input id="aem" type="email" placeholder="البريد الإلكتروني" autocomplete="username" dir="ltr">
+<input id="apw" type="password" placeholder="كلمة المرور" autocomplete="current-password" dir="ltr">
+<button class="b p" id="ago">دخول</button>
+<p id="aer"></p>
+<button class="b" id="ax1">العودة إلى المتجر</button>
+</div>
+
+<div id="aap" hidden>
+<header><b>لوحة المدير</b><small id="aue" dir="ltr"></small><button class="b" id="ax2">المتجر</button><button class="b" id="aso">خروج</button></header>
+<nav class="tabs"><button class="on" data-t="p">المنتجات</button><button data-t="v">الفيديوهات</button><button data-t="s">إعدادات الموقع</button></nav>
+<main>
+<section id="atp">
+<div class="note" id="asn" hidden>التصاميم والفيديوهات الحالية لم تُستورد بعد. استوردها أولًا لتتمكن من تعديلها وحذفها من هنا.</div>
+<div class="bar"><button class="b p" id="aadd">إضافة منتج</button><button class="b" id="aimp" hidden>استيراد التصاميم الحالية</button></div>
+<div id="als"></div>
+</section>
+<section id="atv" hidden><div class="bar"><button class="b p" id="avadd">إضافة فيديو</button></div><div id="avl"></div></section>
+<section id="ats" hidden>
+<label>عنوان الواجهة</label><input id="ash">
+<label>وصف الواجهة</label><input id="asd">
+<label>رقم واتساب (بصيغة دولية بدون +)</label><input id="asw" inputmode="numeric" dir="ltr">
+<label>العملة</label><input id="asr" placeholder="ج.م">
+<label>فيديو الخلفية (اسم الملف أو رابطه، مثل hero.mp4)</label><input id="asv" dir="ltr">
+<div class="fa"><button class="b p" id="ass">حفظ الإعدادات</button></div>
+</section>
+</main>
+</div>
+
+<dialog id="afm">
+<h2 id="aft">إضافة منتج</h2>
+<label>اسم المنتج</label><input id="afn">
+<label>الاسم بالإنجليزية (اختياري)</label><input id="afe" dir="ltr">
+<label>التصنيف</label><input id="afk" list="akl" placeholder="مثل: فوانيس"><datalist id="akl"></datalist>
+<div class="g2"><div><label>السعر (اختياري)</label><input id="afp" type="number" min="0" inputmode="decimal"></div><div><label>السعر القديم (عند التخفيض)</label><input id="afo" type="number" min="0" inputmode="decimal"></div></div>
+<label>الشارة</label><select id="afb"><option value="">بدون</option><option value="new">جديد</option><option value="best">الأكثر مبيعًا</option></select>
+<label>الصورة (من جهازك)</label><input id="afi" type="file" accept="image/*">
+<label>أو اسم ملف / رابط صورة</label><input id="afu" dir="ltr" placeholder="5.png">
+<img id="apv" alt="" hidden>
+<div class="fa"><button class="b p" id="asv2">حفظ</button><button class="b" id="acx">إلغاء</button></div>
+</dialog>
+<dialog id="avm"><h2>إضافة فيديو</h2><label>رفع من الجهاز</label><input id="avf" type="file" accept="video/*"><label>أو اسم ملف / رابط فيديو</label><input id="avu" dir="ltr" placeholder="4.mp4"><p id="avp"></p><div class="fa"><button class="b p" id="avsv">حفظ</button><button class="b" id="avcx">إلغاء</button></div></dialog>
+</div>
 <div id="ts" role="status" aria-live="polite"></div>
 
 <script>
-let WA='201040529741',CUR='ج.م';const KM={'فوانيس':'lan','هلال':'hil','إضاءة':'lit','زينة وديكور':'dec','أجواء':'amb'};const D=[["1.png","فانوس رمضان بإضاءة دافئة"],["2.png","أجواء رمضانية هادئة"],["3.png","زينة رمضان التقليدية"],["4.png","هلال رمضان المضيء"],["5.png","فوانيس رمضانية فخمة"],["6.png","إضاءة رمضانية ليلية"],["7.png","ديكور رمضان العصري"],["8.png","لمسة روحانية لشهر رمضان"],["9.png","أجواء الإفطار الرمضاني"],["10.png","رمضان يجمعنا"],["12.png","رمضان يجمعنا"],["11.jpg","رمضان يجمعنا"],["16.jpg","رمضان يجمعنا"],["13.jpg","رمضان يجمعنا"],["15.jpg","رمضان يجمعنا"],["17.jpg","رمضان يجمعنا"],["18.jpg","رمضان يجمعنا"],["19.jpg","رمضان يجمعنا"],["20.jpg","رمضان يجمعنا"],["21.jpg","رمضان يجمعنا"],["22.jpg","رمضان يجمعنا"],["23.jpg","رمضان يجمعنا"],["24.jpg","رمضان يجمعنا"],["25.jpg","رمضان يجمعنا"],["26.jpg","رمضان يجمعنا"],["27.jpg","فانوس رمضان بإضاءة دافئة"],["28.jpg","أجواء رمضانية هادئة"],["29.jpg","زينة رمضان التقليدية"],["30.jpg","هلال رمضان المضيء"],["31.jpg","فوانيس رمضانية فخمة"],["32.jpg","إضاءة رمضانية ليلية"],["33.jpg","ديكور رمضان العصري"],["34.jpg","لمسة روحانية لشهر رمضان"],["35.jpg","أجواء الإفطار الرمضاني"],["36.jpg","رمضان يجمعنا"],["37.jpg","رمضان يجمعنا"],["38.jpg","رمضان يجمعنا"],["39.jpg","رمضان يجمعنا"],["40.jpg","رمضان يجمعنا"]],V=["1.mp4", "2.mp4", "3.mp4"];
+let WA='201040529741',CUR='ج.م';const KM={'فوانيس':'lan','هلال':'hil','إضاءة':'lit','زينة وديكور':'dec','أجواء':'amb'};const D=[["1.png","فانوس رمضان بإضاءة دافئة"],["2.png","أجواء رمضانية هادئة"],["3.png","زينة رمضان التقليدية"],["4.png","هلال رمضان المضيء"],["5.png","فوانيس رمضانية فخمة"],["6.png","إضاءة رمضانية ليلية"],["7.png","ديكور رمضان العصري"],["8.png","لمسة روحانية لشهر رمضان"],["9.png","أجواء الإفطار الرمضاني"],["10.png","رمضان يجمعنا"],["12.png","رمضان يجمعنا"],["11.jpg","رمضان يجمعنا"],["16.jpg","رمضان يجمعنا"],["13.jpg","رمضان يجمعنا"],["15.jpg","رمضان يجمعنا"],["17.jpg","رمضان يجمعنا"],["18.jpg","رمضان يجمعنا"],["19.jpg","رمضان يجمعنا"],["20.jpg","رمضان يجمعنا"],["21.jpg","رمضان يجمعنا"],["22.jpg","رمضان يجمعنا"],["23.jpg","رمضان يجمعنا"],["24.jpg","رمضان يجمعنا"],["25.jpg","رمضان يجمعنا"],["26.jpg","رمضان يجمعنا"],["27.jpg","فانوس رمضان بإضاءة دافئة"],["28.jpg","أجواء رمضانية هادئة"],["29.jpg","زينة رمضان التقليدية"],["30.jpg","هلال رمضان المضيء"],["31.jpg","فوانيس رمضانية فخمة"],["32.jpg","إضاءة رمضانية ليلية"],["33.jpg","ديكور رمضان العصري"],["34.jpg","لمسة روحانية لشهر رمضان"],["35.jpg","أجواء الإفطار الرمضاني"],["36.jpg","رمضان يجمعنا"],["37.jpg","رمضان يجمعنا"],["38.jpg","رمضان يجمعنا"],["39.jpg","رمضان يجمعنا"],["40.jpg","رمضان يجمعنا"]];let V=["1.mp4", "2.mp4", "3.mp4"];
 const T={ar:{title:'رمضان كريم',h1:'رمضان كريم',hp:'تصاميم وأجواء رمضانية. اختر ما يعجبك واطلبه مباشرة عبر واتساب.',shop:'تسوّق الآن',watch:'شاهد الفيديوهات',lg:'EN',lang:'English',theme:'تبديل الوضع',nav_g:'المعرض',nav_v:'الفيديوهات',nav_c:'تواصل',home:'الرئيسية',favs:'المفضلة',order:'قائمة الطلب',st_d:'تصميم',st_v:'فيديو',st_c:'تصنيفات',g_t:'المعرض',search:'ابحث في التصاميم',sort:'الترتيب',so_d:'الترتيب الافتراضي',so_a:'أبجديًا',all:'الكل',count:'{n} تصميم',c_lan:'فوانيس',c_hil:'هلال',c_lit:'إضاءة',c_dec:'زينة وديكور',c_amb:'أجواء',add:'أضف للطلب',qv:'عرض سريع',wa:'واتساب',v_t:'الفيديوهات',c_t:'تواصل معنا',c_p:'اطلب أو استفسر عن أي تصميم مباشرة عبر واتساب.',send:'أرسل الطلب عبر واتساب',pcs:'{n} قطعة',close:'إغلاق',prev:'السابق',next:'التالي',rm:'حذف',file:'الملف',msg_h:'مرحبًا، أود طلب التصاميم التالية:',msg_i:'مرحبًا، أستفسر عن هذا التصميم:',t_add:'تمت الإضافة إلى قائمة الطلب',t_del:'تم الحذف من قائمة الطلب',t_fa:'تمت الإضافة إلى المفضلة',t_fr:'أُزيل من المفضلة',empty_s:'لا توجد نتائج. جرّب كلمة أخرى أو اختر «الكل».',empty_c:'قائمة الطلب فارغة. أضف تصاميم من المعرض.',empty_f:'لم تحفظ أي تصميم بعد.',adm:'لوحة المدير',b_new:'جديد',b_best:'الأكثر مبيعًا',total:'الإجمالي'},
 en:{title:'Ramadan Kareem',h1:'Ramadan Kareem',hp:'Ramadan designs and moods. Pick what you love and order it directly on WhatsApp.',shop:'Shop now',watch:'Watch the films',lg:'عربي',lang:'العربية',theme:'Switch theme',nav_g:'Collection',nav_v:'Films',nav_c:'Contact',home:'Home',favs:'Favorites',order:'Order list',st_d:'Designs',st_v:'Films',st_c:'Categories',g_t:'The collection',search:'Search designs',sort:'Sort',so_d:'Default order',so_a:'A to Z',all:'All',count:'{n} designs',c_lan:'Lanterns',c_hil:'Crescent',c_lit:'Lighting',c_dec:'Decor',c_amb:'Moods',add:'Add to order',qv:'Quick view',wa:'WhatsApp',v_t:'Films',c_t:'Get in touch',c_p:'Ask about or order any design directly on WhatsApp.',send:'Send order on WhatsApp',pcs:'{n} pcs',close:'Close',prev:'Previous',next:'Next',rm:'Remove',file:'File',msg_h:'Hello, I would like to order these designs:',msg_i:'Hello, I am asking about this design:',t_add:'Added to your order list',t_del:'Removed from your order list',t_fa:'Saved to favorites',t_fr:'Removed from favorites',empty_s:'No results. Try another word or choose All.',empty_c:'Your order list is empty. Add designs from the collection.',empty_f:'No favorites yet.',adm:'Admin panel',b_new:'New',b_best:'Best seller',total:'Total'}};
 const EN={'فانوس رمضان بإضاءة دافئة':'Ramadan lantern with warm light','أجواء رمضانية هادئة':'Calm Ramadan atmosphere','زينة رمضان التقليدية':'Traditional Ramadan decor','هلال رمضان المضيء':'Glowing Ramadan crescent','فوانيس رمضانية فخمة':'Luxurious Ramadan lanterns','إضاءة رمضانية ليلية':'Ramadan night lighting','ديكور رمضان العصري':'Modern Ramadan decor','لمسة روحانية لشهر رمضان':'A spiritual touch for Ramadan','أجواء الإفطار الرمضاني':'Iftar atmosphere','رمضان يجمعنا':'Ramadan brings us together'};
@@ -339,13 +426,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){qv.hidden?closeD():
 function applyLang(){const h=document.documentElement;h.lang=lang;h.dir=lang==='ar'?'rtl':'ltr';document.title=t('title');$$('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));$$('[data-p]').forEach(e=>e.placeholder=t(e.dataset.p));$$('[data-l]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.l)));chips();draw();sync()}
 $('#lgb').onclick=()=>{lang=lang==='ar'?'en':'ar';S('lang',lang);applyLang()};
 $('#thb').onclick=()=>{theme=theme==='dark'?'light':'dark';S('theme',theme);document.documentElement.dataset.theme=theme}
-$('#fl').innerHTML=V.map(v=>`<figure class="rv"><video muted loop playsinline preload="none" data-s="${v}"></video><a class="wb" href="https://wa.me/${WA}" target="_blank" rel="noopener" aria-label="WhatsApp">${ic('wa')}</a></figure>`).join('');
-$$('video').forEach(v=>{v.muted=true;vio.observe(v)});
+function films(){$('#fl').innerHTML=V.map(v=>`<figure class="rv"><video muted loop playsinline preload="none" data-s="${v}"></video><a class="wb" href="https://wa.me/${WA}" target="_blank" rel="noopener" aria-label="WhatsApp">${ic('wa')}</a></figure>`).join('');$$('#fl video').forEach(v=>{v.muted=true;vio.observe(v)});$('#n2').dataset.n=V.length;$('#n2').textContent=V.length;obs()}films();
+const hv=$('#hv');if(hv)new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?hv.play().catch(()=>{}):hv.pause())).observe(hv);
+$('#admb').onclick=()=>{closeD();window.__openAdmin?window.__openAdmin():toast('جارٍ التحميل، حاول بعد لحظات')};
 $('#n1').dataset.n=I.length;$('#n2').dataset.n=V.length;$('#n3').dataset.n=new Set(I.map(i=>i.k)).size;$$('.cnt').forEach(e=>cio.observe(e));
 $('#cta').href=$('#fw').href=`https://wa.me/${WA}`;$('#fw').textContent='+'+WA.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})$/,'$1 $2 $3 $4');$('#yr').textContent='© '+new Date().getFullYear();
 if(matchMedia('(hover:hover)').matches)$$('.mg').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.12}px,${(e.clientY-r.top-r.height/2)*.2}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
 function stats(){const a=I.length,b=new Set(I.map(i=>i.k)).size;$('#n1').dataset.n=a;$('#n3').dataset.n=b;$('#n1').textContent=a;$('#n3').textContent=b}
-window.__fb=(a,s)=>{const c=x=>String(x??'').replace(/[<>&"'`]/g,''),u=x=>String(x??'').replace(/["'<>`\s]/g,'');if(s.ht)T.ar.h1=c(s.ht);if(s.hs)T.ar.hp=c(s.hs);if(s.wa)WA=String(s.wa).replace(/\D/g,'')||WA;if(s.cur)CUR=c(s.cur);if(s.hv){const v=$('#hv');v.src=u(s.hv);v.play().catch(()=>{})}if(a.length||s.seeded)I=a.map(x=>({s:'p_'+x.id,c:c(x.n),e:c(x.ne),k:KM[c(x.k)]||c(x.k)||'amb',p:+x.p||0,o:+x.po||0,b:x.b==='new'||x.b==='best'?x.b:'',im:u(x.im)}));cat='*';stats();$('#cta').href=$('#fw').href=`https://wa.me/${WA}`;applyLang()};
+window.__fb=(a,s,vs)=>{const c=x=>String(x??'').replace(/[<>&"'`]/g,''),u=x=>String(x??'').replace(/["'<>`\s]/g,'');if(s.ht)T.ar.h1=c(s.ht);if(s.hs)T.ar.hp=c(s.hs);if(s.wa)WA=String(s.wa).replace(/\D/g,'')||WA;if(s.cur)CUR=c(s.cur);if(s.hv){const v=$('#hv');v.src=u(s.hv);v.play().catch(()=>{})}if(a.length||s.seeded)I=a.map(x=>({s:'p_'+x.id,c:c(x.n),e:c(x.ne),k:KM[c(x.k)]||c(x.k)||'amb',p:+x.p||0,o:+x.po||0,b:x.b==='new'||x.b==='best'?x.b:'',im:u(x.im)}));if(vs&&(vs.length||s.vseeded))V=vs.map(x=>u(x.u)).filter(Boolean);films();cat='*';stats();$('#cta').href=$('#fw').href=`https://wa.me/${WA}`;applyLang()};
 document.documentElement.dataset.theme=theme;applyLang();obs();
 addEventListener('scroll',()=>$('#hd').classList.toggle('sc',scrollY>40),{passive:true});$('#hd').classList.toggle('sc',scrollY>40);
 let gone=false;const hideL=()=>{if(gone)return;gone=true;$('#ld').classList.add('x');document.body.classList.add('go')};
@@ -354,10 +442,58 @@ setTimeout(hideL,2800);
 </script>
 <script type="module">
 import{initializeApp}from'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
-import{getFirestore,collection,getDocs,doc,getDoc}from'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
-try{const db=getFirestore(initializeApp({apiKey:"AIzaSyBq3jRrnvD7C4clkt_qVh9H4s8FyNy-4Vg",authDomain:"hasson-8654e.firebaseapp.com",projectId:"hasson-8654e",storageBucket:"hasson-8654e.firebasestorage.app",messagingSenderId:"864045285188",appId:"1:864045285188:web:6fbc549bf8bf9076e0e111"}));
-const[ps,st]=await Promise.all([getDocs(collection(db,'products')),getDoc(doc(db,'settings','site'))]);
-window.__fb(ps.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>(b.ts||0)-(a.ts||0)),st.exists()?st.data():{})}catch(e){console.warn('Firestore:',e)}
+import{getFirestore,collection,getDocs,doc,getDoc,setDoc,addDoc,deleteDoc,writeBatch}from'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+const CDN='https://www.gstatic.com/firebasejs/10.12.2/';
+const app=initializeApp({apiKey:"AIzaSyBq3jRrnvD7C4clkt_qVh9H4s8FyNy-4Vg",authDomain:"hasson-8654e.firebaseapp.com",projectId:"hasson-8654e",storageBucket:"hasson-8654e.firebasestorage.app",messagingSenderId:"864045285188",appId:"1:864045285188:web:6fbc549bf8bf9076e0e111"});
+const db=getFirestore(app),$=s=>document.querySelector(s);
+const SEED=[["1.png","فانوس رمضان بإضاءة دافئة","فوانيس","Ramadan lantern with warm light"],["2.png","أجواء رمضانية هادئة","أجواء","Calm Ramadan atmosphere"],["3.png","زينة رمضان التقليدية","زينة وديكور","Traditional Ramadan decor"],["4.png","هلال رمضان المضيء","هلال","Glowing Ramadan crescent"],["5.png","فوانيس رمضانية فخمة","فوانيس","Luxurious Ramadan lanterns"],["6.png","إضاءة رمضانية ليلية","إضاءة","Ramadan night lighting"],["7.png","ديكور رمضان العصري","زينة وديكور","Modern Ramadan decor"],["8.png","لمسة روحانية لشهر رمضان","أجواء","A spiritual touch for Ramadan"],["9.png","أجواء الإفطار الرمضاني","أجواء","Iftar atmosphere"],["10.png","رمضان يجمعنا","أجواء","Ramadan brings us together"],["12.png","رمضان يجمعنا","أجواء","Ramadan brings us together"],["11.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["16.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["13.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["15.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["17.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["18.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["19.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["20.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["21.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["22.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["23.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["24.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["25.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["26.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["27.jpg","فانوس رمضان بإضاءة دافئة","فوانيس","Ramadan lantern with warm light"],["28.jpg","أجواء رمضانية هادئة","أجواء","Calm Ramadan atmosphere"],["29.jpg","زينة رمضان التقليدية","زينة وديكور","Traditional Ramadan decor"],["30.jpg","هلال رمضان المضيء","هلال","Glowing Ramadan crescent"],["31.jpg","فوانيس رمضانية فخمة","فوانيس","Luxurious Ramadan lanterns"],["32.jpg","إضاءة رمضانية ليلية","إضاءة","Ramadan night lighting"],["33.jpg","ديكور رمضان العصري","زينة وديكور","Modern Ramadan decor"],["34.jpg","لمسة روحانية لشهر رمضان","أجواء","A spiritual touch for Ramadan"],["35.jpg","أجواء الإفطار الرمضاني","أجواء","Iftar atmosphere"],["36.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["37.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["38.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["39.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"],["40.jpg","رمضان يجمعنا","أجواء","Ramadan brings us together"]],VSEED=["1.mp4", "2.mp4", "3.mp4"];
+const cl=s=>String(s??'').replace(/[<>&"'`]/g,'').trim(),cu=s=>String(s??'').replace(/["'<>`\s]/g,''),byTs=(a,b)=>(b.ts||0)-(a.ts||0);
+const nm=u=>{try{return decodeURIComponent(u.split('?')[0].split('/').pop())}catch(e){return u}};
+const BN={new:'جديد',best:'الأكثر مبيعًا'};
+const ERR={'auth/invalid-credential':'البريد أو كلمة المرور غير صحيحة','auth/invalid-email':'البريد غير صالح','auth/too-many-requests':'محاولات كثيرة، حاول لاحقًا','auth/operation-not-allowed':'فعّل تسجيل الدخول بالبريد وكلمة المرور من Authentication في Firebase','auth/network-request-failed':'تحقق من الاتصال بالإنترنت'};
+const rd=()=>Promise.all([getDocs(collection(db,'products')),getDocs(collection(db,'videos')),getDoc(doc(db,'settings','site'))]);
+/* ---------- store: read products, videos and settings ---------- */
+async function pull(){try{const[a,v,b]=await rd();window.__fb(a.docs.map(d=>({...d.data(),id:d.id})).sort(byTs),b.exists()?b.data():{},v.docs.map(d=>({...d.data(),id:d.id})).sort(byTs))}catch(e){console.warn('Firestore:',e)}}
+pull();
+/* ---------- admin panel ---------- */
+let au=null,P=[],VL=[],S={},eid=null,img='';
+async function openAdmin(){$('#ad').hidden=false;document.body.style.overflow='hidden';if(au)return;try{const m=await import(CDN+'firebase-auth.js');window.__am=m;au=m.getAuth(app);m.onAuthStateChanged(au,u=>{$('#alg').hidden=!!u;$('#aap').hidden=!u;if(u){$('#aue').textContent=u.email;load()}})}catch(e){$('#aer').textContent='تعذّر تحميل خدمة الدخول، تحقق من الاتصال بالإنترنت'}}
+function closeAdmin(){$('#ad').hidden=true;document.body.style.overflow='';if(location.hash==='#admin')history.replaceState(null,'',location.pathname+location.search);pull()}
+window.__openAdmin=openAdmin;if(location.hash==='#admin')openAdmin();
+$('#ax1').onclick=$('#ax2').onclick=closeAdmin;
+$('#ago').onclick=async()=>{$('#aer').textContent='';try{await window.__am.signInWithEmailAndPassword(au,$('#aem').value.trim(),$('#apw').value)}catch(e){$('#aer').textContent=ERR[e.code]||e.code}};
+$('#apw').onkeydown=e=>{if(e.key==='Enter')$('#ago').click()};
+$('#aso').onclick=()=>window.__am.signOut(au);
+const TB={p:'atp',v:'atv',s:'ats'};
+document.querySelectorAll('#ad .tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#ad .tabs button').forEach(x=>x.classList.toggle('on',x===b));for(const k in TB)$('#'+TB[k]).hidden=k!==b.dataset.t});
+async function load(){try{const[a,v,b]=await rd();P=a.docs.map(d=>{const x=d.data();return{id:d.id,n:cl(x.n),ne:cl(x.ne),k:cl(x.k),p:+x.p||0,po:+x.po||0,b:x.b||'',im:cu(x.im),ts:x.ts||0}}).sort(byTs);VL=v.docs.map(d=>({id:d.id,u:cu(d.data().u),ts:d.data().ts||0})).sort(byTs);S=b.exists()?b.data():{};render()}catch(e){$('#als').innerHTML='<p class="em">تعذّر قراءة قاعدة البيانات ('+(e.code||e.message)+').<br>تأكد من إنشاء Firestore Database في Firebase وأن القواعد تسمح بالقراءة والكتابة.</p>'}}
+function render(){$('#asn').hidden=$('#aimp').hidden=!((!S.seeded&&SEED.length)||(!S.vseeded&&VSEED.length));
+$('#als').innerHTML=P.length?P.map(p=>`<div class="r"><img src="${p.im}" alt=""><div><h3>${p.n}</h3><small>${p.k||'—'}${p.p?' · '+p.p:''}${p.b?' · '+(BN[p.b]||''):''}</small></div><div class="rb"><button class="b" data-e="${p.id}">تعديل</button><button class="b d" data-d="${p.id}">حذف</button></div></div>`).join(''):'<p class="em">لا توجد منتجات في قاعدة البيانات بعد.</p>';
+$('#avl').innerHTML=VL.length?VL.map(v=>`<div class="r"><video src="${v.u}" muted playsinline preload="metadata"></video><div><h3>${nm(v.u).slice(0,40)}</h3></div><button class="b d" data-v="${v.id}">حذف</button></div>`).join(''):'<p class="em">لا توجد فيديوهات في قاعدة البيانات بعد.</p>';
+$('#akl').innerHTML=[...new Set(P.map(p=>p.k).filter(Boolean))].map(k=>`<option value="${k}">`).join('');
+$('#ash').value=S.ht||'';$('#asd').value=S.hs||'';$('#asw').value=S.wa||'';$('#asr').value=S.cur||'';$('#asv').value=S.hv||''}
+$('#als').onclick=async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.e)openF(P.find(x=>x.id===b.dataset.e));if(b.dataset.d&&confirm('حذف هذا المنتج نهائيًا؟')){try{await deleteDoc(doc(db,'products',b.dataset.d));toast('تم الحذف');load()}catch(x){toast('تعذّر الحذف: '+x.code)}}};
+$('#avl').onclick=async e=>{const b=e.target.closest('[data-v]');if(b&&confirm('حذف هذا الفيديو نهائيًا؟')){try{await deleteDoc(doc(db,'videos',b.dataset.v));toast('تم الحذف');load()}catch(x){toast('تعذّر الحذف: '+x.code)}}};
+async function seedP(){const b0=Date.now();for(let i=0;i<SEED.length;i+=400){const w=writeBatch(db);SEED.slice(i,i+400).forEach(([im,n,k,ne],j)=>w.set(doc(collection(db,'products')),{n,ne,k,p:0,po:0,b:'',im,ts:b0-(i+j)*1000}));await w.commit()}await setDoc(doc(db,'settings','site'),{seeded:true},{merge:true});S.seeded=true}
+async function seedV(){const b0=Date.now(),w=writeBatch(db);VSEED.forEach((u,j)=>w.set(doc(collection(db,'videos')),{u,ts:b0-j*1000}));await w.commit();await setDoc(doc(db,'settings','site'),{vseeded:true},{merge:true});S.vseeded=true}
+$('#aimp').onclick=async()=>{if(!confirm('استيراد التصاميم والفيديوهات الحالية إلى قاعدة البيانات؟'))return;$('#aimp').disabled=true;try{if(!S.seeded&&SEED.length)await seedP();if(!S.vseeded&&VSEED.length)await seedV();toast('تم الاستيراد');load()}catch(e){toast('تعذّر الاستيراد: '+(e.code||e.message))}$('#aimp').disabled=false};
+/* products */
+function openF(p){eid=p?p.id:null;img=p?p.im:'';$('#aft').textContent=p?'تعديل المنتج':'إضافة منتج';$('#afn').value=p?p.n:'';$('#afe').value=p?p.ne:'';$('#afk').value=p?p.k:'';$('#afp').value=p&&p.p||'';$('#afo').value=p&&p.po||'';$('#afb').value=p?p.b:'';$('#afi').value='';$('#afu').value=img.startsWith('data:')?'':img;$('#apv').src=img;$('#apv').hidden=!img;$('#afm').showModal()}
+$('#aadd').onclick=()=>openF(null);$('#acx').onclick=()=>$('#afm').close();
+$('#afu').oninput=()=>{img=cu($('#afu').value);$('#apv').src=img;$('#apv').hidden=!img};
+$('#afi').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const b=await createImageBitmap(f),r=Math.min(1,1000/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*r);c.height=Math.round(b.height*r);c.getContext('2d').drawImage(b,0,0,c.width,c.height);let q=.82,d=c.toDataURL('image/jpeg',q);while(d.length>850000&&q>.4){q-=.1;d=c.toDataURL('image/jpeg',q)}img=d;$('#apv').src=d;$('#apv').hidden=false;$('#afu').value=''}catch(x){toast('تعذّر قراءة الصورة، جرّب صورة أخرى')}};
+$('#asv2').onclick=async()=>{const n=cl($('#afn').value);if(!n)return toast('اكتب اسم المنتج');if(!img)return toast('أضف صورة للمنتج');
+const old=eid&&P.find(x=>x.id===eid),d={n,ne:cl($('#afe').value),k:cl($('#afk').value)||'أجواء',p:Math.max(0,+$('#afp').value||0),po:Math.max(0,+$('#afo').value||0),b:$('#afb').value,im:img,ts:old?old.ts:Date.now()};
+try{if(!S.seeded&&SEED.length&&!P.length){if(!confirm('سيتم استيراد التصاميم الحالية أولًا حتى لا تختفي من المتجر. متابعة؟'))return;await seedP()}
+eid?await setDoc(doc(db,'products',eid),d):await addDoc(collection(db,'products'),d);$('#afm').close();toast('تم الحفظ');load()}catch(e){toast('تعذّر الحفظ: '+(e.code||e.message))}};
+/* videos */
+$('#avadd').onclick=()=>{$('#avf').value='';$('#avu').value='';$('#avp').textContent='';$('#avm').showModal()};$('#avcx').onclick=()=>$('#avm').close();
+$('#avsv').onclick=async()=>{const f=$('#avf').files[0];let u=cu($('#avu').value);if(!f&&!u)return toast('اختر فيديو أو اكتب اسم ملفه');$('#avsv').disabled=true;
+try{if(!S.vseeded&&VSEED.length&&!VL.length){if(!confirm('سيتم استيراد الفيديوهات الحالية أولًا حتى لا تختفي من المتجر. متابعة؟'))throw 0;await seedV()}
+if(f){const st=await import(CDN+'firebase-storage.js'),t=st.uploadBytesResumable(st.ref(st.getStorage(app),'videos/'+Date.now()+'-'+f.name.replace(/[^\w.-]/g,'_')),f);await new Promise((ok,no)=>t.on('state_changed',s=>{$('#avp').textContent=Math.round(s.bytesTransferred/s.totalBytes*100)+'%'},no,ok));u=cu(await st.getDownloadURL(t.snapshot.ref))}
+await addDoc(collection(db,'videos'),{u,ts:Date.now()});$('#avm').close();toast('تمت إضافة الفيديو');load()}catch(e){if(e)toast(f?'تعذّر رفع الفيديو. فعّل Storage في Firebase أو اكتب رابط الفيديو ('+(e.code||'')+')':'تعذّر الحفظ: '+(e.code||e.message))}$('#avsv').disabled=false};
+/* settings */
+$('#ass').onclick=async()=>{const d={ht:cl($('#ash').value),hs:cl($('#asd').value),wa:$('#asw').value.replace(/\D/g,''),cur:cl($('#asr').value),hv:cu($('#asv').value)};try{await setDoc(doc(db,'settings','site'),d,{merge:true});Object.assign(S,d);toast('تم حفظ الإعدادات')}catch(e){toast('تعذّر الحفظ: '+(e.code||e.message))}};
 </script>
 </body>
 </html>
